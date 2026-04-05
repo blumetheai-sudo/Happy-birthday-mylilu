@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Bacha ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #1e1e1e; /* GREY BACKGROUND */
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Center screen */
+.center {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4d6d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff4d6d;
+}
+
+/* Sections */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Glow text */
+.glow {
+    color: #ff4d6d;
+    text-shadow: 0 0 10px #ff4d6d;
+}
+
+/* Fade animation */
+.fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Timeline */
+.timeline div {
+    margin: 20px 0;
+}
+
+/* Hidden message */
+.hidden {
+    display: none;
+}
+
+/* Confetti */
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+/* SLIDESHOW */
+.slideshow {
+    width: 90%;
+    max-width: 350px;
+    margin: 20px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 77, 109, 0.6);
+}
+
+.slideshow img {
+    width: 100%;
+    display: none;
+}
+
+.slideshow img.active {
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<!-- ENTRY -->
+<div class="center" id="entry">
+    <h1 class="glow">Hey mera bacha <br>meri lilu 🥹🤌 ❤️</h1>
+    <button onclick="start()">Tap to Enter</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="main" style="display:none">
+
+    <!-- SLIDESHOW -->
+    <div class="section fade">
+        <div class="slideshow">
+            <img src="Image1.jpg" class="active">
+            <img src="Image2.jpg">
+            <img src="Image3.jpg">
+        </div>
+    </div>
+
+    <!-- LOVE MESSAGE -->
+    <div class="section fade">
+        <h2 class="glow">For You ❤️</h2>
+        <p>
+        Aapko pata hai… yeh 4 mahine sirf time nahi the, yeh meri life ka sabse
+        khoobsurat hissa ban gaye. Aap mere din ka sabse peaceful part ho,
+        meri aadat ho, meri smile ka reason ho.
+
+        Long distance hai… par kabhi aisa laga hi nahi ki aap door ho,
+        kyunki aap hamesha mere dil ke paas ho.
+
+        Shayad main perfect nahi hoon, par ek baat pakki hai —
+        main aapko kabhi hurt nahi karna chahta, kabhi khona nahi chahta.
+
+        Aaj aapka birthday hai… aur main bas itna kehna chahta hoon —
+        Thank you meri life mein aane ke liye ❤️
+        </p>
+    </div>
+
+    <!-- TIMELINE -->
+    <div class="section fade timeline">
+        <h2 class="glow">Our Journey 🌙</h2>
+        <div>Day 1 – Jab aap mile ❤️</div>
+        <div>Late night talks 🌙</div>
+        <div>First “I miss you” 🥺</div>
+        <div>Those emotional moments 💔➡️❤️</div>
+        <div>Today – Your Birthday 🎂</div>
+    </div>
+
+    <!-- COUNTER -->
+    <div class="section fade">
+        <h2 class="glow">Time With You ⏳</h2>
+        <p id="counter"></p>
+    </div>
+
+    <!-- SECRET BUTTON -->
+    <div class="section fade">
+        <button onclick="showMessage()">Click if you love me ❤️</button><br><br><br><br>
+        <p id="secret" class="hidden glow">
+            Mujhe pata hai aap mujhse bahut pyaar karte ho but meri lilu meri toh jaan kurban hai apke upper 🥹🤌❤️ <br><br><br>Aapko pata hai meri bacha… kabhi kabhi main sochta hoon ki kaise aap meri life mein aayi… aur kaise dheere dheere aap meri aadat ban gayi. Yeh 4 mahine… sirf 4 mahine nahi the, yeh meri life ka woh hissa hai jahan maine sach mein jeena seekha hai. <br>
+<br><br><br>
+Meri lilu… meri baby girl… aap sirf ek insaan nahi ho mere liye, aap meri duniya ho. Jab bhi main thak jaata hoon, jab bhi main upset hota hoon… bas aapka naam yaad aata hai aur sab theek lagne lagta hai. Aap meri woh habit ban chuki ho jo main kabhi chhodna hi nahi chahta.
+<br><br><br><br>
+Main sach bolun… toh main aapse itna zyada pyaar karta hoon ki kabhi kabhi dar lagta hai… dar yeh ki kahin main aapko lose na kar doon. Kyunki aap ab sirf meri life ka part nahi ho… aap meri life ho. Aisa lagta hai jaise aap meri veins mein ho… har heartbeat ke saath bas aapka naam hi aata hai.
+<br><br><br><br>
+Long distance hai… haan mushkil hota hai kabhi kabhi… par ek baat hamesha yaad rakhna meri bacha — main kabhi aapko akela nahi chhodunga. Chahe situation kaise bhi ho… main hamesha aapke saath hoon, aapke paas hoon… even agar physically nahi ho paun toh bhi dil se kabhi door nahi jaunga.
+<br><br><br><br>
+Aur thoda fun ke liye… suno 😏  
+aaai jaan haam tohre se bohut pyar karila… kabu chodke naa jai… tohni hamar badu ❤️
+<br><br><br><br>
+Samajh rahi ho na iska matlab? 😌  
+Matlab simple hai… main aapse bohot zyada pyaar karta hoon… aur main kabhi aapko chhod ke nahi jaunga.
+<br><br><br><br>
+Aap meri smile ho, meri peace ho, meri khushi ho, meri aadat ho… aur sach kahun toh meri zarurat ho. Aapke bina sab adhura lagta hai. Main future nahi jaanta… par ek cheez pakki hai — main aapko hamesha pyaar karta rahunga… har situation mein.
+<br><br><br><br>
+Aaj aapka birthday hai… aur main bas itna kehna chahta hoon… thank you meri life mein aane ke liye, mujhe itna special feel karwane ke liye, mujhe pyaar ka actual matlab samjhane ke liye.
+<br><br><br><br>
+I love you so much meri bachi… meri gudiya… meri pyari bachi… meri lilu… mera bihari babu… meri shona… meri kulfi… meri pista barfi… meri rasmalai… meri pani puri… mera jhinu… meri lilu meri baby girl 😚😘
+</p>
+        </p>
+    </div>
+
+    <!-- FINAL -->
+    <div class="section fade">
+        <h1 class="glow">Happy Birthday Meri Jaan meri lilu 🎂❤️</h1>
+        <p>Long distance hai… par dil kabhi door nahi hua</p>
+    </div>
+
+</div>
+
+<canvas id="confetti"></canvas>
+
+<script>
+// Start site + music
+function start() {
+    document.getElementById("entry").style.display = "none";
+    document.getElementById("main").style.display = "block";
+    document.getElementById("music").play();
+}
+
+// Fade on scroll
+const faders = document.querySelectorAll('.fade');
+window.addEventListener('scroll', () => {
+    faders.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 50){
+            el.classList.add('show');
+        }
+    });
+});
+
+// Counter (EDIT DATE HERE)
+const startDate = new Date("2025-11-28"); // CHANGE THIS
+
+setInterval(() => {
+    const now = new Date();
+    const diff = now - startDate;
+
+    let days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    let hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+
+    document.getElementById("counter").innerText =
+        days + " days " + hours + " hours together ❤️";
+}, 1000);
+
+// Secret message
+function showMessage(){
+    document.getElementById("secret").style.display = "block";
+}
+
+// SLIDESHOW LOGIC
+let slides = document.querySelectorAll(".slideshow img");
+let index = 0;
+
+setInterval(() => {
+    slides[index].classList.remove("active");
+    index = (index + 1) % slides.length;
+    slides[index].classList.add("active");
+}, 2500);
+
+// Confetti
+const canvas = document.getElementById("confetti");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let pieces = [];
+
+for(let i=0;i<100;i++){
+    pieces.push({
+        x: Math.random()*canvas.width,
+        y: Math.random()*canvas.height,
+        speed: Math.random()*3+2
+    });
+}
+
+function update(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    pieces.forEach(p=>{
+        p.y += p.speed;
+        if(p.y > canvas.height) p.y = 0;
+        ctx.fillRect(p.x,p.y,5,5);
+    });
+    requestAnimationFrame(update);
+}
+update();
+</script>
+
+</body>
+</html>
